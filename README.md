@@ -17,6 +17,7 @@ Each daily entry works through a realistic Platform Partnerships scenario and ma
 2. [Day 32](week07/day32.md) – How the boundary is applied to a standard case
 3. [Day 40](week09/day40.md) – The formalized Rules v1 (where Days 30–39 converge)
 4. [Day 50](week11/day50.md) – Rules v1 in practice: a full workflow with controlled AI autonomy
+5. [Day 60](week13/day60.md) – Rules in action: a synthetic Agent-to-Agent prototype with Human gates
 
 ## Project Roadmap
 
@@ -68,6 +69,8 @@ A week-by-week overview of the AI Platform Builder Bootcamp.
 | 10 | End-to-End Partner Workflow: Clarification, Decision, Communication, and Closure | [Days 45–49](LEARNING_JOURNEY.md#week-10) |
 | 11 | Delegation, clarification limits, prioritization, and model governance | [Days 50–54](LEARNING_JOURNEY.md#week-11) |
 | 12 | Agent-to-Agent clarification, evidence reconciliation, continuity, requirements, and exceptions | [Days 55–59](LEARNING_JOURNEY.md#week-12) |
+| 13 | Agent-to-Agent prototype, clarification verification, and Human gates | [Week 13](LEARNING_JOURNEY.md#week-13) |
+
 
 [View the complete day-by-day journey](LEARNING_JOURNEY.md)
 

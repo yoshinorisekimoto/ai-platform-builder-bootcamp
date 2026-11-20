@@ -80,3 +80,8 @@ This document contains the complete day-by-day record of the AI Platform Builder
 - [Day 57 – Agent Communication Failure and Business Continuity](week12/day57.md)
 - [Day 58 – Agent-to-Agent Partner Requirements Alignment](week12/day58.md)
 - [Day 59 – Standard Work, Exception Tickets, and Human Authorization](week12/day59.md)
+
+
+### Week 13
+
+- [Day 60 – Agent-to-Agent Prototype](week13/day60.md)
