@@ -19,6 +19,21 @@ Each daily entry works through a realistic Platform Partnerships scenario and ma
 4. [Day 50](week11/day50.md) – Rules v1 in practice: a full workflow with controlled AI autonomy
 5. [Day 60](week13/day60.md) – Rules in action: a synthetic Agent-to-Agent prototype with Human gates
 
+
+## AI Agent Management: From Tacit Knowledge to Explicit Delegation
+
+A central challenge in AI Agent Management is translating Human tacit knowledge into explicit Delegation Boundaries.
+
+Human managers consider context, uncertainty, urgency, risk, and business impact. AI Agents need clear objectives, authorized actions, and criteria for clarification and escalation.
+
+**Core Principle: Clarification Before Decision**
+
+When critical information is missing, Agents should ask targeted questions before making evidence-dependent decisions.
+
+This does not mean stopping all work. Authorized activities may continue, but AI advice must not replace verified Evidence or Human authorization.
+
+See [Day 61](week13/day61.md) for the applied case and independent Fugu review.
+
 ## Project Roadmap
 
 See the [Bootcamp Roadmap](ROADMAP.md) for the Day 30–120 direction and milestones.
