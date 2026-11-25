@@ -33,7 +33,7 @@ When critical information is missing, Agents should ask targeted questions befor
 
 This does not mean stopping all work. Authorized activities may continue, but AI advice must not replace verified Evidence or Human authorization.
 
-See [Day 61](week13/day61.md) for the applied case and independent Fugu review.
+See [Day 61](week13/day61.md) for the applied case and independent AI review.
 
 ## Project Roadmap
 
