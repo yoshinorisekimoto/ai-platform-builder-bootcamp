@@ -27,8 +27,8 @@ Current Delegation Stage: `HUMAN_REVIEW`.
 - Synthetic API latency case: baseline 200ms, observed 800ms
 - 200 slow requests out of 1,000
 - Three business days until planned launch
-- ChatGPT-authored investigation proposal
-- Independent Fugu review obtained through Sakana API
+- AI-assisted investigation proposal
+- Independent AI review obtained through an external API
 - Python-controlled review status
 
 ### Stage-Specific Roles
@@ -69,9 +69,9 @@ Current Delegation Stage: `HUMAN_REVIEW`.
 
 1. Human identifies the problem and remaining uncertainties.
 2. Agents clarify facts and gather permitted Evidence.
-3. ChatGPT prepares an investigation proposal.
+3. A primary AI assistant prepares an investigation proposal.
 4. Python maintains deterministic workflow controls.
-5. Fugu independently reviews the proposal.
+5. An independent AI reviewer evaluates the proposal.
 6. Human evaluates the review and selects improvements.
 7. Unresolved decisions remain with authorized Human owners.
 
@@ -218,8 +218,7 @@ does not justify unsupported conclusions.
 
 ---
 
-## Python and Fugu Test Results
-
+## Python and Independent AI Review Test Results
 
 ### Offline Test
 
@@ -232,7 +231,7 @@ Verified output:
 - Status: `WAIT`
 - Reason: `Root cause remains unverified.`
 - Next owner: `PLATFORM_ENGINEERING`
-- Fugu not called (offline test).
+- External model not called (offline test).
 
 **Result:** PASS — verified after the Python owner-label correction.
 
@@ -260,7 +259,7 @@ The actual live-run Python status remained:
 **Result:** PASS for API connectivity, advisory output,
 and unchanged Python status in the observed run.
 
-### Human Evaluation of Fugu's Review
+### Human Evaluation of the Independent Review
 
 Two recommendations were accepted:
 
@@ -277,7 +276,6 @@ every Q2/Q3 detail.
 Therefore, this experiment demonstrates independent review
 but not a controlled comparison of model quality.
 
-
 ### Updated Offline Test
 
 The proposal text was revised to incorporate the two
@@ -293,13 +291,15 @@ Verified output:
 - Status: `WAIT`
 - Reason: `Root cause remains unverified.`
 - Next owner: `PLATFORM_ENGINEERING`
-- Fugu not called (offline test).
+- External model not called (offline test).
 
 **Result:** PASS.
 
 The accepted recommendations are documented in the proposal
 text. Automated checkpoint scheduling and Go/No-Go evaluation
 have not been implemented.
+
+---
 
 ## Governance
 
@@ -308,8 +308,8 @@ have not been implemented.
 Record:
 
 - Synthetic case inputs
-- ChatGPT-authored proposal
-- Actual Fugu review output
+- AI-assisted investigation proposal
+- Actual independent AI review output
 - Human-selected recommendations
 - Python status and next owner
 - Missing Evidence and unresolved launch criteria
@@ -357,10 +357,12 @@ while preserving Human accountability.
 ### Limitations and Future Compatibility
 
 - Investigation data and Agent interactions are synthetic.
-- Fugu's review is an actual API response to a synthetic case.
-- The ChatGPT proposal was authored in the development
+- The independent review was obtained through a real Sakana API
+  call using the `fugu` model.
+- The primary AI proposal was authored in the development
   conversation, not generated through a separate live API call.
-- Python's `WAIT` decision is independent of Fugu's opinion.
+- Python's `WAIT` decision is independent of the external
+  model's opinion.
 - The prototype does not autonomously communicate with
   an Agency, TAM, or Platform Engineering.
 - Early checkpoints and Go/No-Go criteria are proposed
