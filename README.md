@@ -15,11 +15,9 @@ Each daily entry works through a realistic Platform Partnerships scenario and ma
 **Recommended reading order for reviewers (5–10 min):**
 
 1. [Day 30](week07/day30.md) – Why a Human-AI boundary is needed
-2. [Day 32](week07/day32.md) – How the boundary is applied to a standard case
-3. [Day 40](week09/day40.md) – The formalized Rules v1 (where Days 30–39 converge)
-4. [Day 50](week11/day50.md) – Rules v1 in practice: a full workflow with controlled AI autonomy
-5. [Day 60](week13/day60.md) – Rules in action: a synthetic Agent-to-Agent prototype with Human gates
-6. [Day 61](week13/day61.md) – Clarification Before Decision, context-aware delegation, and independent AI review
+2. [Day 40](week09/day40.md) – The formalized Rules v1 (where Days 30–39 converge)
+3. [Day 60](week13/day60.md) – Rules in action: a synthetic Agent-to-Agent prototype with Human gates
+4. [Day 61](week13/day61.md) – Clarification Before Decision, context-aware delegation, and independent AI review
 
 ## AI Agent Management: From Tacit Knowledge to Explicit Delegation
 
