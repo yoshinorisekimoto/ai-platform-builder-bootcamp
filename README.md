@@ -9,7 +9,8 @@ Each case study works through a realistic partnership scenario. AI structures th
 See the [Agent Operating Rules](AGENTS.md) for the current Human-AI responsibility boundaries.
 
 ## How to Read This Repository
-Each daily entry works through a realistic Platform Partnerships scenario and makes the Human-AI boundary explicit: what the AI may do, what it must escalate, and what a human reviews. Earlier entries (Days 1–43) use a scenario-and-checklist format; from Day 44, each entry specifies one stage of the End-to-End Partner Workflow (inputs, rules, stop conditions) and then applies it to a test case. Entries build cumulatively — later cases reuse and refine rules established in earlier ones. From Day 51, a Platform Agent and a partner-side Agency Agent work together inside a Delegation Boundary pre-approved by the Platform Partner Lead.
+Each daily entry works through a realistic Platform Partnerships scenario and makes the Human-AI boundary explicit: what the AI may do, what it must escalate, and what a human reviews. Earlier entries (Days 1–43) use a scenario-and-checklist format; from Day 44, each entry specifies one stage of the End-to-End Partner Workflow (inputs, rules, stop conditions) and then applies it to a test case. Entries build cumulatively — later cases reuse and refine rules established in earlier ones. From Day 51, a Platform Agent and a partner-side Agency Agent work together inside a Delegation Boundary pre-approved by the Platform Partner Lead. From Day 61, each case includes Decision / Execution / Control exercises alongside Python test results and independent AI review where applicable.
+
 
 **Recommended reading order for reviewers (5–10 min):**
 
@@ -18,7 +19,7 @@ Each daily entry works through a realistic Platform Partnerships scenario and ma
 3. [Day 40](week09/day40.md) – The formalized Rules v1 (where Days 30–39 converge)
 4. [Day 50](week11/day50.md) – Rules v1 in practice: a full workflow with controlled AI autonomy
 5. [Day 60](week13/day60.md) – Rules in action: a synthetic Agent-to-Agent prototype with Human gates
-
+6. [Day 61](week13/day61.md) – Clarification Before Decision, context-aware delegation, and independent AI review
 
 ## AI Agent Management: From Tacit Knowledge to Explicit Delegation
 
@@ -84,8 +85,7 @@ A week-by-week overview of the AI Platform Builder Bootcamp.
 | 10 | End-to-End Partner Workflow: Clarification, Decision, Communication, and Closure | [Days 45–49](LEARNING_JOURNEY.md#week-10) |
 | 11 | Delegation, clarification limits, prioritization, and model governance | [Days 50–54](LEARNING_JOURNEY.md#week-11) |
 | 12 | Agent-to-Agent clarification, evidence reconciliation, continuity, requirements, and exceptions | [Days 55–59](LEARNING_JOURNEY.md#week-12) |
-| 13 | Agent-to-Agent prototype, clarification verification, and Human gates | [Week 13](LEARNING_JOURNEY.md#week-13) |
-
+| 13 | Agent-to-Agent prototype, independent AI review, context-aware delegation, and Human gates | [Week 13](LEARNING_JOURNEY.md#week-13) |
 
 [View the complete day-by-day journey](LEARNING_JOURNEY.md)
 
