@@ -86,4 +86,6 @@ This document contains the complete day-by-day record of the AI Platform Builder
 
 - [Day 60 – Agent-to-Agent Prototype](week13/day60.md)
 - [Day 61 – Independent AI Review and Context-Aware Delegation](week13/day61.md)
+- [Day 62 – Evidence Quality and Standardization Delegation](week13/day62.md)
+
 
