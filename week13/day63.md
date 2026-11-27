@@ -7,8 +7,6 @@ Translate Human-approved Delegation Boundaries into testable Python authorizatio
 
 Explore how Platform Agents should handle permission checks, changing instructions, and overlapping Human decision authorities.
 
-**Goal: Reduce Tacit Knowledge While Increasing Agent Autonomy.**
-
 Common rules: [Shared Framework](../AGENTS.md#shared-framework-end-to-end-partner-workflow-days-41-50) and [Delegation Model](../AGENTS.md#delegation-model-day-51).
 
 This is Stage 23 of the End-to-End Partner Workflow.
