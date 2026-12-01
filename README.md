@@ -42,12 +42,10 @@ Milestones are directional and may evolve as the project develops.
 These case studies explore practical partnership decisions, including partner exceptions, platform stability vs. speed, executive decision support, human-AI responsibility boundaries, and Agent-to-Agent evidence reconciliation.
 
 - [Day 23 - Strategic Partner Exception vs Platform Standardization](week05/day23.md)
-- [Day 28 - Balancing Platform Stability and Commercial Speed](week06/day28.md)
 - [Day 29 - AI-Assisted Executive Decision Brief with Human Guardrails](week06/day29.md)
 - [Day 32 - Applying Agent Rules to a Standard API Request](week07/day32.md)
-- [Day 35 - Minimum Information and Permission](week08/day35.md)
-- [Day 53 - Priority-Aware Parallel Workflow Control](week11/day53.md)
 - [Day 56 - Agent-to-Agent Evidence Reconciliation](week12/day56.md)
+- [Day 64 - Repeatable Prioritization and Alternative Planning](week13/day64.md)
 
 ## Topics
 - AI Agent Workflows
@@ -82,8 +80,8 @@ A week-by-week overview of the AI Platform Builder Bootcamp.
 | 9 | Rules v1, Partner intake, and evidence and permission controls  | [Days 40–44](LEARNING_JOURNEY.md#week-9)|
 | 10 | End-to-End Partner Workflow: Clarification, Decision, Communication, and Closure | [Days 45–49](LEARNING_JOURNEY.md#week-10) |
 | 11 | Delegation, clarification limits, prioritization, and model governance | [Days 50–54](LEARNING_JOURNEY.md#week-11) |
-| 12 | Agent-to-Agent clarification, evidence reconciliation, continuity, requirements, and exceptions | [Days 55–59](LEARNING_JOURNEY.md#week-12) |
-| 13 | Agent-to-Agent prototype, independent AI review, context-aware delegation, and Human gates | [Week 13](LEARNING_JOURNEY.md#week-13) |
+| 12 | Agent-to-Agent prototype, independent AI review, permission enforcement, and repeatable prioritization | [Days 55–59](LEARNING_JOURNEY.md#week-12) |
+| 13 | Agent-to-Agent prototype, independent AI review, context-aware delegation, and Human gates | [Days 60–64](LEARNING_JOURNEY.md#week-13) |
 
 [View the complete day-by-day journey](LEARNING_JOURNEY.md)
 

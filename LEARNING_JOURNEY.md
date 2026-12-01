@@ -88,6 +88,7 @@ This document contains the complete day-by-day record of the AI Platform Builder
 - [Day 61 – Independent AI Review and Context-Aware Delegation](week13/day61.md)
 - [Day 62 – Evidence Quality and Standardization Delegation](week13/day62.md)
 - [Day 63 – Permission Enforcement and Domain-Based Authority](week13/day63.md)
+- [Day 64 – Repeatable Prioritization and Alternative Planning](week13/day64.md)
 
 
 
