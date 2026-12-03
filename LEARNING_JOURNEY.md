@@ -81,7 +81,6 @@ This document contains the complete day-by-day record of the AI Platform Builder
 - [Day 58 – Agent-to-Agent Partner Requirements Alignment](week12/day58.md)
 - [Day 59 – Standard Work, Exception Tickets, and Human Authorization](week12/day59.md)
 
-
 ### Week 13
 
 - [Day 60 – Agent-to-Agent Prototype](week13/day60.md)
@@ -90,5 +89,8 @@ This document contains the complete day-by-day record of the AI Platform Builder
 - [Day 63 – Permission Enforcement and Domain-Based Authority](week13/day63.md)
 - [Day 64 – Repeatable Prioritization and Alternative Planning](week13/day64.md)
 
+### Week 14
+
+- [Day 65 – Role-Based Autonomy and Management Feedback](week14/day65.md)
 
 
