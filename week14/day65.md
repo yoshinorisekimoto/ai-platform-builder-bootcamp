@@ -56,7 +56,7 @@ Implementation: `week14/day65.py`; reviewer: `week14/day65_review.py`.
 | Normal Python | 32/32 PASS (24 built-in + 8 separate checks) |
 | Optimized Python (`-O`) | 32/32 PASS (24 built-in + 8 separate checks) |
 
-Both review responses completed (external model: Sakana `fugu`). Final corrections passed local tests but were
+Both review responses completed. Final corrections passed local tests but were
 not independently re-reviewed. No external operational actions or policy changes occurred.
 
 ## 5. Governance and Next Milestone

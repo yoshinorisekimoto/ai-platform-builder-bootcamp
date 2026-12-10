@@ -66,7 +66,7 @@ Implementation: `week14/day67.py`; reviewer: `week14/day67_review.py`.
 
 | Verification | Result |
 |---|---|
-| Initial independent AI review (Sakana `fugu`) | PASS WITH LIMITATIONS; two defects identified |
+| Initial independent AI review | PASS WITH LIMITATIONS; two defects identified |
 | Corrections | Overflow rejection audit; named schedule clarification requests |
 | Normal Python / Optimized Python (`-O`) | 18/18 PASS each (15 original + 3 regression tests) |
 | Final independent AI review | PASS WITH LIMITATIONS; both defects resolved; no material defects reported |
