@@ -93,4 +93,5 @@ This document contains the complete day-by-day record of the AI Platform Builder
 
 - [Day 65 – Role-Based Autonomy and Management Feedback](week14/day65.md)
 - [Day 66 – Decision Revalidation](week14/day66.md)
+- [Day 67 – Decision-Ready Management Communication](week14/day67.md)
 
