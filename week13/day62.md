@@ -123,7 +123,7 @@ The Q1–Q3 outcomes are exercise conclusions, not individual Python executions.
 
 Command: `python3 week13/day62_review.py`
 
-A real Sakana API call using the OpenAI Python SDK and `fugu` model produced an advisory review. The initial response was truncated; a subsequent call returned a complete response.
+A real external model API call produced an advisory review. The initial response was truncated; a subsequent call returned a complete response.
 
 | Finding | Recommended improvement |
 |---|---|

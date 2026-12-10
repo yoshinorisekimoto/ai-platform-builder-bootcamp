@@ -241,8 +241,7 @@ Command:
 
 `python3 week13/day61.py --live`
 
-A real Sakana API call through the OpenAI Python SDK
-using the `fugu` model returned an independent review.
+A real external model API call returned an independent review.
 
 The reviewer identified:
 
@@ -357,8 +356,7 @@ while preserving Human accountability.
 ### Limitations and Future Compatibility
 
 - Investigation data and Agent interactions are synthetic.
-- The independent review was obtained through a real Sakana API
-  call using the `fugu` model.
+- The independent review was obtained through a real external model API call.
 - The primary AI proposal was authored in the development
   conversation, not generated through a separate live API call.
 - Python's `WAIT` decision is independent of the external

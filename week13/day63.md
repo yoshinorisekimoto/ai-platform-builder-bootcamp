@@ -145,11 +145,11 @@ However, these passing tests did not establish that permission checks or Domain 
 
 Command: `python3 week13/day63_review.py`
 
-Two rounds of real Fugu API review were performed.
+Two rounds of real external model review were performed.
 
 The first response was incomplete. The second review completed successfully after increasing the output limit and adding response-status checks.
 
-Fugu identified the following issues:
+The reviewer identified the following issues:
 
 | Finding | Improvement |
 |---|---|
@@ -161,7 +161,7 @@ Fugu identified the following issues:
 
 **Human evaluation:** Adopt these improvements within the synthetic prototype, without introducing a production authentication system.
 
-Fugu remained advisory. It did not approve any external action.
+The review remained advisory. It did not approve any external action.
 
 ### Final Python Test
 

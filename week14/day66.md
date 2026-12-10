@@ -58,7 +58,7 @@ Implementation: `week14/day66.py`; reviewer: `week14/day66_review.py`.
 
 | Verification | Result |
 |---|---|
-| Independent AI review (Sakana `fugu`) | PASS WITH LIMITATIONS; no material defects identified |
+| Independent AI review | PASS WITH LIMITATIONS; no material defects identified |
 | Normal Python | 19/19 PASS (16 built-in + 3 separate checks) |
 | Optimized Python (`-O`) | 19/19 PASS (16 built-in + 3 separate checks) |
 
