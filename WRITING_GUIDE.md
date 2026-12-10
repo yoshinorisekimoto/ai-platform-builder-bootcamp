@@ -68,6 +68,7 @@ For each pattern:
   Day 36; the series is written entirely in English from that point on.
 - Day 41-43 remain in their original, heavier format and are not retrofitted.
   This lighter template applies from Day 44 onward only.
+- Do not name specific AI models or vendors; use "independent AI review" or "external model".  
 
 ## Why This Exists
 
