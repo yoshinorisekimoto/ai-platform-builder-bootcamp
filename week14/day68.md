@@ -71,6 +71,7 @@ A synthetic benchmark increases from $500 to $800 in expected monthly gross prof
 |---|---:|---:|
 | D | 76 | 64 |
 | E | 74 | 65 |
+
 Day 68 uses a newly calibrated rubric and illustrative supported inputs. The scores are not direct revisions of Day 67's scores.
 
 The Agent proposes a review but continues using v1 until v2 is approved and effective.
