@@ -86,7 +86,7 @@ A week-by-week overview of the AI Platform Builder Bootcamp.
 | 11 | Delegation, clarification limits, prioritization, and model governance | [Days 50–54](LEARNING_JOURNEY.md#week-11) |
 | 12 | Agent-to-Agent clarification, evidence reconciliation, continuity, requirements, and exceptions | [Days 55–59](LEARNING_JOURNEY.md#week-12) |
 | 13 | Agent-to-Agent prototype, independent AI review, permission enforcement, and repeatable prioritization | [Days 60–64](LEARNING_JOURNEY.md#week-13) |
-| 14 | Role-based autonomy and management feedback | [Week 14](LEARNING_JOURNEY.md#week-14) |
+| 14 | Role-based autonomy, decision revalidation, scoring calibration, and common governance | [Days 65–69](LEARNING_JOURNEY.md#week-14) |
 
 [View the complete day-by-day journey](LEARNING_JOURNEY.md)
 
