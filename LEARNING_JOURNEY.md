@@ -96,3 +96,7 @@ This document contains the complete day-by-day record of the AI Platform Builder
 - [Day 67 – Decision-Ready Management Communication](week14/day67.md)
 - [Day 68 – Scoring Calibration and Reproducibility](week14/day68.md)
 - [Day 69 – Common Governance Integration](week14/day69.md)
+
+### Week 15
+
+- [Day 70 – Trust, Permission and Governance](week15/day70.md)
