@@ -35,12 +35,13 @@ See [Day 61](week13/day61.md) for the applied case and independent AI review.
 
 Delegate a role and objective, not just tasks. The Agent investigates, analyzes, and recommends; the Platform Partner Lead acts as its manager, giving feedback and owning business decisions. Autonomy does not mean working in isolation.
 
+See [Day 65](week14/day65.md) for the applied case.
+
 **Earned Autonomy**
 
 Reduce Human Review only after meeting measurable criteria, including Human-validated cases, zero critical misses, and explicit Human approval. A single critical miss restores full review.
 
 See [Day 70](week15/day70.md) for the qualification design.
-See [Day 65](week14/day65.md) for the applied case.
 
 ## Project Roadmap
 
