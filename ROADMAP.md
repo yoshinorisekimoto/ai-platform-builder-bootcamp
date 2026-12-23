@@ -22,9 +22,11 @@ All prototypes use synthetic data and are designed with future real-world deploy
 | **Day 50** | **End-to-End Partner Workflow** | Let AI handle a partner request from evidence collection through decision preparation, while humans own the decision gate. Apply minimum-information and minimum-permission principles so the agent only receives what it needs. |
 | **Day 60** | **Agent-to-Agent Prototype** | Enable a synthetic Agency Agent and Platform Agent to exchange requirements, evidence, and clarification questions before escalating exceptions to a human. |
 | **Day 70** | **Trust / Permission / Governance** | Add permissions, confidence thresholds, approval gates, audit trails, and controls that prevent agents from making unauthorized commitments. |
-| **Day 80** | **Cross-Industry Stress Test** | Test the operating model across different platform environments such as Digital Advertising, Commerce, and Fintech. |
-| **Day 90** | **Agentic Partnership OS v1** | Connect request intake, agent-to-agent coordination, evidence analysis, human decision, partner response, executive communication, and audit trail into one working prototype. |
-| **Day 120** | **Real-World Deployment Blueprint** | Define how the prototype could safely move into a real company environment, including security, privacy, access control, observability, governance, rollout, and business KPIs. |
+| **Day 80** | **AI Reliability and Cost Evaluation** | Evaluate AI reasoning on unseen synthetic cases. Measure critical errors, accuracy, API costs, token usage, and Human workload. |
+| **Day 90** | **Partnership Strategy and Growth** | Explore partner selection, segmentation, joint value creation, profitability, and ecosystem growth. |
+| **Day 100** | **Integrated Agent-to-Agent Operations** | Connect partner requests, evidence validation, planning, Human approval, communication, and audit records in a simulated environment. |
+| **Day 110** | **Operational Resilience and Governance** | Test failure recovery, access controls, approval integrity, privacy, and operational monitoring. |
+| **Day 120** | **Deployment Blueprint and Final Evaluation** | Assess business value, reliability, cost efficiency, scalability, and remaining requirements for real-world deployment. |
 
 ---
 

@@ -70,6 +70,19 @@ For each pattern:
   This lighter template applies from Day 44 onward only.
 - Do not name specific AI models or vendors; use "independent AI review" or "external model".  
 
+## Confidentiality and Publication Policy
+
+These rules apply to all published project content.
+
+- Keep all scenarios industry-neutral.
+- Use fictional organizations and synthetic data.
+- Do not disclose employer-specific information, partner identities,
+  proprietary processes, or actual business metrics.
+- Avoid details that could indirectly identify an employer,
+  industry, or business relationship.
+- Express professional experience through general decision-making
+  principles and transferable business knowledge.
+
 ## Why This Exists
 
 Day 41 was 177 lines; by Day 43, repeated boilerplate had pushed a single

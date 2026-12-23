@@ -1,22 +1,58 @@
 # AI Platform Builder Bootcamp
 
-I believe partner work is about to change: AI agents on the platform side and the partner side will soon work with each other directly. This self-directed bootcamp is how I am learning what that means in practice, and how I am searching for repeatable patterns that any partner team can standardize and scale. Everything here is built from daily case studies, not a production system.
+Drawing on over a decade of experience in Platform Partnerships,
+I explore how AI agents can support business growth,
+operational efficiency, and responsible decision-making.
 
-The ongoing question is this: in partner-facing work, such as API integrations, partner prioritization, exception handling, and cross-functional execution, where can AI act safely, and where must a human still decide?
+I believe AI agents on both sides of a partnership will increasingly
+work with each other directly.
 
-Each case study works through a realistic partnership scenario. AI structures the evidence and handles approved standard work; judgment, accountability, and trust-building stay with humans.
+This raises a fundamental question:
+
+**Where can AI act independently, and where must humans retain responsibility?**
+
+Through daily case studies and Python prototypes, I explore
+how partnership teams can standardize, delegate, and scale
+their operations while maintaining accountability.
+
+This is an independent learning project using illustrative
+scenarios and synthetic data. Production readiness remains unverified.
 
 See the [Agent Operating Rules](AGENTS.md) for the current Human-AI responsibility boundaries.
 
 ## How to Read This Repository
-Each daily entry works through a realistic Platform Partnerships scenario and makes the Human-AI boundary explicit: what the AI may do, what it must escalate, and what a human reviews. Earlier entries (Days 1–43) use a scenario-and-checklist format; from Day 44, each entry specifies one stage of the End-to-End Partner Workflow (inputs, rules, stop conditions) and then applies it to a test case. Entries build cumulatively — later cases reuse and refine rules established in earlier ones. From Day 51, a Platform Agent and a partner-side Agency Agent work together inside a Delegation Boundary pre-approved by the Platform Partner Lead. From Day 61, each case includes Decision / Execution / Control exercises alongside Python test results and independent AI review where applicable. From Day 65, entries use a compact, table-based format.
 
-**Recommended reading order for reviewers (5–10 min):**
+Each case explores a practical business question,
+the reasoning behind a decision, and how AI agents
+can support its execution.
 
-1. [Day 30](week07/day30.md) – Why a Human-AI boundary is needed
-2. [Day 40](week09/day40.md) – The formalized Rules v1 (where Days 30–39 converge)
-3. [Day 60](week13/day60.md) – Rules in action: a synthetic Agent-to-Agent prototype with Human gates
-4. [Day 61](week13/day61.md) – Clarification Before Decision, context-aware delegation, and independent AI review
+You can start with any case that interests you.
+
+### Recommended Reading
+
+| Day | Key Question |
+|---|---|
+| [Day 30](week07/day30.md) | Where should Human responsibility begin? |
+| [Day 40](week09/day40.md) | How can business judgment become reusable rules? |
+| [Day 60](week13/day60.md) | How can two AI agents work together? |
+| [Day 64](week13/day64.md) | How can limited resources be prioritized consistently? |
+| [Day 70](week15/day70.md) | When should AI earn greater autonomy? |
+
+### Key Terms
+
+| Term | Meaning |
+|---|---|
+| Platform Agent | AI supporting the platform organization |
+| Agency Agent | AI representing a business partner |
+| Delegation Boundary | The scope of actions authorized in advance |
+| Evidence | Information used to support or challenge a decision |
+| Human Review | A person evaluates an AI recommendation or result |
+
+### Current Progress
+
+- **Designed:** Agent responsibilities and governance rules.
+- **Tested:** Python prototypes using synthetic scenarios.
+- **To be validated:** AI reasoning on unseen cases, operational reliability, and business impact.
 
 ## AI Agent Management: From Tacit Knowledge to Explicit Delegation
 A central challenge in AI Agent Management is translating Human tacit knowledge into explicit Delegation Boundaries.
@@ -49,13 +85,16 @@ See the [Bootcamp Roadmap](ROADMAP.md) for the Day 30–120 direction and milest
 Milestones are directional and may evolve as the project develops.
 
 ## Featured Case Studies
-These case studies explore practical partnership decisions, including partner exceptions, executive decision support, human-AI responsibility boundaries, Agent-to-Agent evidence reconciliation, and repeatable prioritization.
 
-- [Day 23 - Strategic Partner Exception vs Platform Standardization](week05/day23.md)
-- [Day 29 - AI-Assisted Executive Decision Brief with Human Guardrails](week06/day29.md)
-- [Day 32 - Applying Agent Rules to a Standard API Request](week07/day32.md)
-- [Day 56 - Agent-to-Agent Evidence Reconciliation](week12/day56.md)
-- [Day 64 - Repeatable Prioritization and Alternative Planning](week13/day64.md)
+What would you do in these situations?
+
+- [Day 23](week05/day23.md) — Would you delay platform improvements for a $40M contract?
+- [Day 56](week12/day56.md) — Can 100% success and 50 API errors both be correct?
+- [Day 66](week14/day66.md) — Would you change an agreed plan to protect $100K in existing monthly revenue?
+- [Day 67](week14/day67.md) — Why recommend a project scoring 74 over one scoring 82?
+- [Day 69](week14/day69.md) — Would you choose an AI reviewer with 87% accuracy over one with 95%?
+
+All figures are illustrative and used for learning purposes.
 
 ## Topics
 - AI Agent Workflows
@@ -67,11 +106,12 @@ These case studies explore practical partnership decisions, including partner ex
 - GitHub
 
 ## Goals
-- Build reusable platform frameworks.
+
+- Build reusable frameworks for Platform Partnerships.
 - Design AI-assisted operational workflows.
-- Explore API integration and cloud architecture.
-- Create portfolio-ready projects.
-- Continuously improve through practical experiments.
+- Explore API integration and Agent-to-Agent collaboration.
+- Evaluate AI reliability, operational efficiency, and costs.
+- Explore how AI can support partnership strategy and business growth.
 
 ## Learning Journey
 
