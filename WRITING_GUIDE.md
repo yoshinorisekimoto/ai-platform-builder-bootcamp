@@ -1,98 +1,312 @@
-# Writing Guide: End-to-End Partner Workflow (Days 41-50)
+# Writing Guide — AI Platform Builder Bootcamp
 
-This guide defines the writing format for the Day 41-50 sub-series, "End-to-End
-Partner Workflow." It exists so that drafting (via ChatGPT) and review (via
-Claude) stay consistent even across separate sessions that don't share
-conversation history.
+## 1. Purpose
 
-## Article Template (fixed from Day 44 onward)
+This guide establishes consistent writing and review standards across
+the AI Platform Builder Bootcamp.
+
+The project explores the intersection of Platform Partnerships
+and AI Agent Management through practical business decisions,
+experiments, and operational design.
+
+The three central perspectives are:
+
+- Growth — Business opportunities and partnership strategy.
+- Efficiency — Resource allocation, workload, and cost-effectiveness.
+- Risk — Reliability, decision authority, and governance.
+
+The intended audience includes Platform Partnerships practitioners,
+business leaders, and hiring managers.
+
+## 2. Evolution of the Writing Format
+
+| Period | Primary writing format |
+|---|---|
+| Days 01–40 | Learning records and foundational concepts |
+| Days 41–43 | Detailed workflow specifications |
+| Days 44–60 | Standardized workflow documentation |
+| Days 61–70 | AI Agent Management and applied business judgment |
+| Day 71 onward | Business case studies and experimental findings |
+
+Historical articles retain their original formats.
+
+The following writing standards apply from Day 71 onward.
+
+## 3. Writing Principles
+
+Each article should give readers a reason to keep reading.
+
+- Start with a concrete business dilemma or an interesting finding.
+- Make the central question clear within the opening paragraphs.
+- Explain why the decision matters in practical terms.
+- Preserve the author's professional judgment and reasoning.
+- Include changes in thinking when they genuinely occurred.
+- Document unexpected results, failures, and corrections honestly.
+- Avoid inventing surprises, disagreements, or dramatic conclusions.
+- Keep explanations accessible to readers without an engineering background.
+- Avoid unnecessary repetition of established governance principles.
+
+Each article should contribute a new decision, observation,
+experiment, or practical insight.
+
+## 4. Article Length and Language
+
+- Write public articles entirely in English.
+- Target 60–100 lines per article.
+- Keep articles within 150 lines.
+- Use short paragraphs and concise sentences.
+- Use tables when they improve comprehension.
+- Avoid unnecessary technical terminology and boilerplate.
+- Use first-person language when expressing personal judgment.
+- Keep established terminology consistent across articles.
+
+Technical implementation details should primarily remain
+in the accompanying Python file.
+
+## 5. Article Structure
+
+The following template is a reference.
+Adapt section headings to the subject of each article.
 
 ```markdown
-# Day [N]: [Stage Name]
+# Day [N] — [A compelling question or unexpected finding]
 
-## Objective
+[Introduce the business dilemma, decision, or experimental finding.]
 
-[The purpose of this stage, in 1-2 sentences.]
-Common rules, vocabulary, roles, and AI–Human boundaries are defined in
-the [Shared Framework](https://github.com/yoshinorisekimoto/ai-platform-builder-bootcamp/blob/main/AGENTS.md#shared-framework-end-to-end-partner-workflow-days-41-50).
-This is Stage [X] of the End-to-End Partner Workflow (Days 41–50).
+[Explain why it matters to the reader.]
 
-## Stage Specification
+## 1. Objective
 
-### Inputs
+[Explain the purpose of this exercise in one or two sentences.]
 
-### Stage-Specific Role(s)
+Common rules: [Shared Framework](../AGENTS.md#shared-framework-end-to-end-partner-workflow-days-41-50) and [Delegation Model](../AGENTS.md#delegation-model-day-51).
 
-*(Whenever a new role appears, define it in one line.)*
+Current Delegation Stage: `[ACTUAL_DELEGATION_STAGE]`.
 
-### [Name of the rule unique to this stage]
+## 2. [Business Context or Decision]
 
-### Outputs
+[Describe the situation, constraints, available evidence,
+and the author's decision.]
 
-### Stop Conditions
+## 3. [Operational Approach]
 
-### Workflow
+[Explain execution, responsibilities, resource requirements,
+and relevant trade-offs.]
 
-## Applied to This Case
+## 4. [Experiment or Applied Case]
 
-### Case
+[Describe the test design, evaluation criteria,
+and actual results when available.]
 
-### Actions
+## 5. [Findings or Unexpected Results]
 
-For each pattern:
+[Explain what happened, what failed, and what was corrected
+when applicable.]
 
-- Action: `UPPERCASE_SNAKE_CASE` (start with a base-form imperative verb)
-- Status: ...
-- Next owner: ...
-- Resume Condition: ... (if the action stops)
+## 6. What I Learned
 
-### Test Result (table: Test case / Expected result / Result)
+[Describe the practical insight and its implications
+for future business decisions.]
 
-## Governance
+## 7. Limitations and Next Steps
 
-### Stage-Specific Audit Requirements
+[Explain what remains unverified and what should be tested next.]
 
-### Human Review Points
-
-### Future Compatibility
+Implementation: [dayNN.py](dayNN.py)
 ```
 
-## Rules (important)
+Sections may be combined or omitted when they do not contribute
+to the article.
 
-- Do not repeat shared rules (the 8 Platform AI prohibitions, the
-  Notify/Escalate/Resume Condition definitions, the standard AI and Human
-  Boundary language). Always link to the Shared Framework in AGENTS.md
-  instead.
-- Do not add non-English explanatory sections (e.g. a "plain-language"
-  or "for a younger reader" summary). This practice was discontinued as of
-  Day 36; the series is written entirely in English from that point on.
-- Day 41-43 remain in their original, heavier format and are not retrofitted.
-  This lighter template applies from Day 44 onward only.
-- Do not name specific AI models or vendors; use "independent AI review" or "external model".  
+Do not force every article into an identical structure.
 
-## Confidentiality and Publication Policy
+### Mandatory Formatting Rules
+
+- Discontinue sequential workflow Stage numbering from Day 71.
+- Retain the Current Delegation Stage.
+- Retain links to the Shared Framework and Delegation Model.
+- Use the actual delegation status supported by the exercise.
+- Include an implementation link when a Python file exists.
+- Do not automatically restore historical template requirements.
+
+## 6. Titles and Opening Paragraphs
+
+Prefer titles that raise a meaningful question or communicate
+an unexpected finding.
+
+Examples:
+
+- The AI Passed. The Evaluator Failed.
+- Does a Second AI Justify Its Cost?
+- Who Actually Saves Time When AI Takes Over?
+- Can One AI Audit Its Own Work?
+- Would You Trust an AI That Is Right 99% of the Time?
+
+Avoid generic titles that describe only the learning topic.
+
+Readers should understand the central dilemma before encountering
+detailed specifications or implementation explanations.
+
+## 7. Business Judgment and Decision-Making
+
+Exercises should explore three dimensions:
+
+- Decision — What should be done and why?
+- Execution — How should it be implemented and measured?
+- Control — What conditions determine success, failure,
+  escalation, or termination?
+
+These dimensions should inform the article without requiring
+identical section headings.
+
+Where relevant, distinguish between:
+
+- Business value and implementation cost.
+- Short-term workload and long-term efficiency.
+- Total team workload and individual workload.
+- Available capacity and required resources.
+- Initial implementation and ongoing operations.
+- Decision authority and execution responsibility.
+
+Preserve the author's original reasoning when it is supported
+by evidence.
+
+Challenge unsupported assumptions and document meaningful
+differences of opinion.
+
+## 8. Roles and Responsibilities
+
+Use established role names consistently.
+
+| Role | Responsibility |
+|---|---|
+| Platform Partner Lead | Business priorities, coordination, and commitments |
+| Platform Engineering | Technical feasibility, implementation, and maintenance |
+| Legal | Legal interpretation and contractual decisions |
+| Operations | Routine execution, monitoring, and operational verification |
+| Domain Owner | Decisions within an assigned area of expertise |
+| Platform AI | Authorized analysis and execution within approved boundaries |
+
+Define any new role in one sentence.
+
+The Platform Partner Lead coordinates cross-functional work.
+Specialized teams retain responsibility for their respective domains.
+
+Avoid assigning all technical, operational, and governance
+responsibilities to a single individual.
+
+## 9. Experimental Integrity
+
+Apply the following principles whenever AI performance is evaluated.
+
+- Define evaluation criteria before testing.
+- Obtain Human approval of reference answers before testing.
+- Keep reference answers hidden from the evaluated AI.
+- Distinguish development cases from unseen evaluation cases.
+- Separate observed results from hypothetical simulations.
+- Distinguish Python verification from actual AI reasoning.
+- Preserve initial failures, corrections, and subsequent results.
+- Record Human decisions that change evaluation outcomes.
+- Never report unexecuted tests as PASS.
+- Never present estimated savings as demonstrated business results.
+
+Where relevant, measure:
+
+- Factual accuracy.
+- Operating rule compliance.
+- Overall pass rate.
+- Critical misses and false positives.
+- API costs and token consumption.
+- Human workload.
+- Processing time and service reliability.
+
+Distinguish measured, estimated, and unavailable values.
+
+Small experiments should be presented with appropriate limitations.
+Successful test results alone do not authorize operational delegation.
+
+## 10. Governance and Shared Rules
+
+AGENTS.md remains the authoritative reference for shared
+operating rules, vocabulary, and delegation boundaries.
+
+Avoid reproducing shared rules in every article.
+
+When workflow actions are documented, use:
+
+- Action: `UPPERCASE_SNAKE_CASE`
+- Status
+- Next owner
+- Resume condition, when applicable
+
+Start action names with a base-form imperative verb.
+
+Human approval requirements and established Domain Owner
+authority remain applicable.
+
+## 11. Confidentiality and Publication Policy
 
 These rules apply to all published project content.
 
 - Keep all scenarios industry-neutral.
-- Use fictional organizations and synthetic data.
-- Do not disclose employer-specific information, partner identities,
-  proprietary processes, or actual business metrics.
-- Avoid details that could indirectly identify an employer,
-  industry, or business relationship.
-- Express professional experience through general decision-making
-  principles and transferable business knowledge.
+- Use fictional organizations and synthetic business data.
+- Avoid recruitment, employment, and hiring-related business scenarios.
+- Never disclose employer-specific information.
+- Never use identifiable customer or Partner information.
+- Never disclose actual contracts, internal processes,
+  proprietary information, or confidential business metrics.
+- Consider indirect identification through combinations of details.
+- Do not name specific AI models, vendors, or providers.
+- Use neutral expressions such as "independent AI review"
+  or "external model".
 
-## Why This Exists
+Professional experience may be described generally as
+"over a decade of experience in Platform Partnerships."
 
-Day 41 was 177 lines; by Day 43, repeated boilerplate had pushed a single
-entry to 343 lines, risking abandonment by external readers (e.g. hiring
-managers skimming the repository). Starting Day 44, shared content moved to
-AGENTS.md so each entry documents only what's new at that stage, keeping
-articles in the 150-200 line range.
+Demonstrate expertise through the quality of business decisions,
+operational design, and evaluation methods.
 
-## Production Process
+## 12. Independent Review and Publication
 
-Each Day entry is drafted by ChatGPT from a working session, then reviewed by
-Claude for structural consistency, logical gaps, and alignment with this
-guide before being committed.
+Before publication, review each article for:
+
+- Business relevance and readability.
+- Logical consistency.
+- Accuracy of calculations and experimental results.
+- Consistency with the accompanying implementation.
+- Alignment with established roles and operating rules.
+- Confidentiality and publication requirements.
+- Clear disclosure of limitations.
+
+Use independent AI review where appropriate.
+
+Document material findings and corrections.
+Do not imply independent verification when it has not occurred.
+
+The author retains final responsibility for business judgment,
+approval, and publication.
+
+## 13. Optional Essays
+
+When an exercise produces a particularly valuable insight,
+consider a separate essay of 300–500 words.
+
+An essay should explore a broader business or management question
+through the author's experience and findings.
+
+Essays are optional and should be published selectively.
+
+## 14. Editorial Standard
+
+A successful article should help readers understand:
+
+- What decision needed to be made?
+- Why was it difficult?
+- What did the author decide?
+- What evidence supported that decision?
+- What happened during implementation or testing?
+- What remains uncertain?
+- What can readers apply to their own organizations?
+
+The value of the project comes from the quality of its decisions,
+experiments, and practical lessons.

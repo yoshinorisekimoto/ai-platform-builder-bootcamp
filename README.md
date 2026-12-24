@@ -88,11 +88,15 @@ Milestones are directional and may evolve as the project develops.
 
 What would you do in these situations?
 
+## Featured Case Studies
+
+What would you do in these situations?
+
 - [Day 23](week05/day23.md) — Would you delay platform improvements for a $40M contract?
 - [Day 56](week12/day56.md) — Can 100% success and 50 API errors both be correct?
 - [Day 66](week14/day66.md) — Would you change an agreed plan to protect $100K in existing monthly revenue?
 - [Day 67](week14/day67.md) — Why recommend a project scoring 74 over one scoring 82?
-- [Day 69](week14/day69.md) — Would you choose an AI reviewer with 87% accuracy over one with 95%?
+- [Day 71](week15/day71.md) — The AI passed. Why did the evaluator fail?
 
 All figures are illustrative and used for learning purposes.
 
